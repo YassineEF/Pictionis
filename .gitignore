@@ -1,0 +1,28 @@
+# Dossiers générés par Android Studio
+/.idea/
+/.gradle/
+/local.properties
+/.cxx/
+/captures/
+/outputs/
+
+# Cache et fichiers temporaires
+*.iml
+*.log
+*.pyc
+*.apk
+*.keystore
+*.jar
+*.class
+*.dex
+
+# Dossiers spécifiques à Android
+/.externalNativeBuild/
+/.build/
+/app/build/
+/build/
+/*.jks
+
+# Configuration spécifique à l'IDE
+/.vscode/
+/.DS_Store

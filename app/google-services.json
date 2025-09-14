@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "41219462853",
+    "project_id": "pictionis-fda19",
+    "storage_bucket": "pictionis-fda19.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:41219462853:android:b2cb003f6c4fe4fc5142ac",
+        "android_client_info": {
+          "package_name": "com.etna.pictionis"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBN0kuLA5oxNNtJOKLOSHcNoY1G6OId4is"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
